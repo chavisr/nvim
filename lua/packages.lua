@@ -30,7 +30,9 @@ vim.pack.add({
   { src = "https://github.com/nvim-tree/nvim-web-devicons" },
   { src = "https://github.com/nvchad/ui" },
   { src = "https://github.com/nvchad/base46" },
-  { src = "https://github.com/saghen/blink.cmp",              version = "v1" },
+  -- { src = "https://github.com/saghen/blink.cmp",              version = "v1" },
+  { src = "https://github.com/saghen/blink.lib", },
+  { src = "https://github.com/saghen/blink.cmp", },
   { src = "https://github.com/rafamadriz/friendly-snippets", },
   { src = "https://github.com/mason-org/mason-lspconfig.nvim" },
   { src = "https://github.com/mason-org/mason.nvim" },
@@ -52,14 +54,14 @@ vim.pack.add({
 
 -- Startup plugin setup; order matters.
 require("plugins.nvchad-ui")
+require("plugins.blink")
 require("plugins.mason")
 require("plugins.mason-lspconfig")
-require("plugins.blink")
 require("plugins.nvim-lspconfig")
 require("plugins.oil")
 require("plugins.telescope")
 require("plugins.gitsigns")
-require("plugins.nvim-surround")
-require("plugins.nvim-autopairs")
-require("plugins.quicker")
+-- require("plugins.nvim-surround")
+-- require("plugins.nvim-autopairs")
+-- require("plugins.quicker")
 -- require("plugins.markdown-preview")
