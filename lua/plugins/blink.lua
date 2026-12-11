@@ -1,7 +1,5 @@
 -- v2
-local cmp = require('blink.cmp')
-cmp.build():pwait()
-cmp.setup({
+require('blink.cmp').setup({
   keymap = {
     preset = 'default',
     ['<A-k>'] = { 'select_prev', 'fallback' },
