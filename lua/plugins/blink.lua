@@ -5,6 +5,7 @@ require('blink.cmp').setup({
     ['<A-k>'] = { 'select_prev', 'fallback' },
     ['<A-j>'] = { 'select_next', 'fallback' },
   },
+  fuzzy = { implementation = "prefer_rust" },
   completion = {
     list = {
       selection = {
