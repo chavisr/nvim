@@ -1,6 +1,5 @@
 require("options")
 require("keymaps")
 require("autocmds")
-require("filetypes")
 require("packages")
-require('vim._core.ui2').enable({ enable = true })
+-- require('vim._core.ui2').enable({ enable = true })
