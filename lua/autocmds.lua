@@ -1,6 +1,3 @@
--- vim.pack update all
-vim.api.nvim_create_user_command('PackUpdate', function() vim.pack.update() end, {})
-
 -- vim.pack delete all
 vim.api.nvim_create_user_command('PackDeleteAll', function()
   local names = {}
